@@ -1,0 +1,57 @@
+{
+  "_synthetic": true,
+  "_notice": "This is a fictional candidate profile created for portfolio demonstration purposes. It does not represent any real person.",
+  "name": "Alex Chen",
+  "location": "Sydney, NSW, Australia",
+  "visaStatus": {
+    "type": "Temporary Graduate Visa (Subclass 485)",
+    "workRights": "Unrestricted full-time work rights in Australia",
+    "expiryNote": "Valid for the duration of the graduate visa period"
+  },
+  "education": {
+    "degree": "Master of Business Analytics",
+    "institution": "Synthetic Australian University",
+    "graduationYear": 2025,
+    "relevantCoursework": [
+      "Business Process Modelling",
+      "Data Analysis and Visualisation",
+      "Requirements Engineering",
+      "Enterprise Systems",
+      "Project Management Fundamentals"
+    ]
+  },
+  "skills": {
+    "technical": ["SQL", "Python", "Excel", "Power BI", "Tableau", "JIRA", "Confluence"],
+    "domain": [
+      "Business Analysis",
+      "Requirements Gathering",
+      "Stakeholder Management",
+      "Process Mapping",
+      "Data Analysis",
+      "User Acceptance Testing"
+    ],
+    "certifications": []
+  },
+  "experience": {
+    "summary": "Recent graduate with internship experience in business analysis and data reporting.",
+    "projects": [
+      {
+        "title": "University Capstone — Process Improvement Study",
+        "type": "Academic project",
+        "description": "Analysed workflow inefficiencies in a simulated logistics operation and proposed process improvements using BPMN modelling."
+      },
+      {
+        "title": "Summer Internship — Reporting Dashboard",
+        "type": "Internship",
+        "description": "Built a Power BI dashboard for a mid-sized organisation tracking key operational metrics."
+      }
+    ]
+  },
+  "preferences": {
+    "targetRoles": ["Business Analyst", "Data Analyst", "Graduate Analyst"],
+    "seniorityLevel": ["Graduate", "Junior", "Entry-level"],
+    "locations": ["Sydney", "Melbourne", "Brisbane", "Remote (Australia)"],
+    "willingToRelocate": true,
+    "industries": ["Technology", "Financial Services", "Government", "Consulting"]
+  }
+}

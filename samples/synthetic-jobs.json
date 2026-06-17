@@ -1,0 +1,96 @@
+{
+  "_synthetic": true,
+  "_notice": "These are fictional job listings created for portfolio demonstration purposes. They do not represent real vacancies, real companies, or real recruitment activity.",
+  "jobs": [
+    {
+      "title": "Graduate Business Analyst",
+      "company": "Wattle Corp",
+      "location": "Sydney NSW",
+      "url": "https://example.com/job/synth-001",
+      "snippet": "Join our 2026 graduate program. Business analysis stream supporting digital transformation initiatives across the organisation.",
+      "freshnessDays": 2,
+      "livenessStatus": "open"
+    },
+    {
+      "title": "Junior Data Analyst",
+      "company": "Banksia Analytics",
+      "location": "Melbourne VIC",
+      "url": "https://example.com/job/synth-002",
+      "snippet": "Entry level data analyst role. SQL, Power BI, and stakeholder reporting. Great opportunity for recent graduates.",
+      "freshnessDays": 5,
+      "livenessStatus": "open"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Eucalyptus Tech",
+      "location": "Brisbane QLD",
+      "url": "https://example.com/job/synth-003",
+      "snippet": "Support GenAI and Microsoft Copilot adoption across the business. Process improvement and requirements gathering.",
+      "freshnessDays": 3,
+      "livenessStatus": "open"
+    },
+    {
+      "title": "Senior Business Analyst",
+      "company": "Fern Digital",
+      "location": "Sydney NSW",
+      "url": "https://example.com/job/synth-004",
+      "snippet": "Lead a team of analysts. 7+ years experience required. Enterprise transformation.",
+      "freshnessDays": 1,
+      "livenessStatus": "open"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Gumtree Services",
+      "location": "Canberra ACT",
+      "url": "https://example.com/job/synth-005",
+      "snippet": "Australian citizenship required. Baseline security clearance. Defence project.",
+      "freshnessDays": 4,
+      "livenessStatus": "open"
+    },
+    {
+      "title": "Process Analyst",
+      "company": "Bottlebrush Partners",
+      "location": "Adelaide SA",
+      "url": "https://example.com/job/synth-006",
+      "snippet": "Process improvement analyst for continuous improvement program. BPMN and Lean Six Sigma experience valued.",
+      "freshnessDays": 6,
+      "livenessStatus": "probable_open"
+    },
+    {
+      "title": "Test Analyst",
+      "company": "Scribbly IT",
+      "location": "Perth WA",
+      "url": "https://example.com/job/synth-007",
+      "snippet": "QA and test automation role. Selenium, Playwright, CI/CD pipelines.",
+      "freshnessDays": 2,
+      "livenessStatus": "open"
+    },
+    {
+      "title": "Change Analyst",
+      "company": "Waratah Consulting",
+      "location": "Sydney NSW",
+      "url": "https://example.com/job/synth-008",
+      "snippet": "Business change analyst supporting transformation program and operating model redesign. Stakeholder communications.",
+      "freshnessDays": 8,
+      "livenessStatus": "uncertain"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Wattle Corp Pty Ltd",
+      "location": "Sydney NSW",
+      "url": "https://example.com/job/synth-009",
+      "snippet": "Business analyst in our technology team. Requirements and process mapping.",
+      "freshnessDays": 4,
+      "livenessStatus": "open"
+    },
+    {
+      "title": "BI Analyst",
+      "company": "Grevillea Data Co",
+      "location": "Remote, Australia",
+      "url": "https://example.com/job/synth-010",
+      "snippet": "Business intelligence reporting analyst. Power BI dashboards and SQL queries. Sponsorship offered.",
+      "freshnessDays": 1,
+      "livenessStatus": "open"
+    }
+  ]
+}

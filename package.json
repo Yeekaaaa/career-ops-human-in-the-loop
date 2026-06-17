@@ -1,0 +1,21 @@
+{
+  "name": "career-ops-human-in-the-loop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-assisted career operations system — human-in-the-loop job assessment portfolio",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/role-taxonomy.test.mjs && node tests/work-rights.test.mjs && node tests/seniority.test.mjs && node tests/fit-score.test.mjs && node tests/duplicate-detection.test.mjs && node tests/assessment-engine.test.mjs",
+    "check-syntax": "node --check src/role-taxonomy.mjs && node --check src/work-rights-rules.mjs && node --check src/seniority-rules.mjs && node --check src/fit-score.mjs && node --check src/duplicate-detection.mjs && node --check src/assessment-engine.mjs"
+  },
+  "keywords": [
+    "job-search",
+    "career",
+    "business-analyst",
+    "human-in-the-loop",
+    "assessment",
+    "portfolio"
+  ],
+  "author": "Yijia Yuan",
+  "license": "MIT"
+}
